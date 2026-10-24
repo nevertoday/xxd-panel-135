@@ -1,0 +1,114 @@
+{
+  "skill_description": "XXD Panel 135｜Street Spot-colour Zine: redraws the key subject of a photo as an experimental street-zine illustration with rough, direct hand-drawn lines, slight exaggeration, flat spot-colour fills, hatching, riso and screen-print grain and small misregistration, plus a few grids, arrows, symbols, numbers or sticker-like labels in a skate-magazine, Y2K collage layout, in 2–4 bold colours from the photo such as cold blue, teal, grey and acid yellow-green, a small subject in large empty space and uneven hand-made lettering. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-135 or asks for zine, skate poster, riso street illustration or Y2K spot-colour graphics from a photo.",
+  "short_description": "街头专色手绘志：用粗粝手绘线、几种撞色专色和 Riso 颗粒，把照片做成街头小志海报",
+  "zh-CN": {
+    "name": "街头专色手绘志",
+    "tagline": "用粗粝的手绘线、几种撞色专色和印刷颗粒，把照片做成一张街头小志海报。",
+    "look": "主体被重新画成直接、随性、带点误差的粗粝线稿，造型可以适度夸张变形，再用平涂专色填色，夹着排线、颗粒和轻微套印偏差，像 Riso 或丝网印出来的。周围可以有少量网格、箭头、符号、编号或贴纸式标签，像滑板杂志和 Y2K 街头拼贴，但不堆砌。颜色从照片里取 2–4 种，调成更鲜明的街头撞色，常见冷蓝、青绿、灰和荧光黄绿。主体小，空场大；标题和注记用粗细不均、带手工误差的字。",
+    "traits": [
+      "粗粝手绘线描",
+      "2–4 种照片专色",
+      "Riso 丝网颗粒",
+      "Y2K 街头拼贴排版",
+      "小主体大空场"
+    ],
+    "good": [
+      "有街头气质的人和物：滑板少年、球鞋、自行车、街边小摊",
+      "动作或姿态夸张一点会更好看的照片：跳跃、奔跑、扭头",
+      "想做成乐队海报、活动传单、潮牌视觉或小志封面的照片"
+    ],
+    "poor": [
+      "想要安静、柔和、古典气质的照片，如婚纱、静物、水墨感风景",
+      "需要写实精确还原的人像或产品",
+      "想要光滑商业矢量、电商风或画面塞满装饰的效果"
+    ]
+  },
+  "en": {
+    "name": "Street Spot-colour Zine",
+    "tagline": "Turns your photo into a street-zine poster with rough hand-drawn lines, a few clashing spot colours and print grain.",
+    "look": "The subject is redrawn in direct, loose, slightly imperfect rough lines, with a bit of exaggeration in its shape, then filled with flat spot colours mixed with hatching, grain and small misregistration, as if it came off a riso or screen press. A few grids, arrows, symbols, numbers or sticker-like labels may appear around it, in the spirit of skate magazines and Y2K street collage, without piling up. Two to four colours from the photo are pushed into bolder street-print clashes, often cold blue, teal, grey and acid yellow-green. The subject is small in a big empty field, and titles and notes use uneven, hand-made lettering.",
+    "traits": [
+      "Rough hand-drawn line",
+      "2–4 spot colours from the photo",
+      "Riso and screen-print grain",
+      "Y2K street collage layout",
+      "Small subject, big empty field"
+    ],
+    "good": [
+      "People and things with street character: a skater, sneakers, a bike, a street stall",
+      "Photos that look better with a little exaggeration: jumping, running, a sharp turn of the head",
+      "Photos for a gig poster, event flyer, streetwear visual or zine cover"
+    ],
+    "poor": [
+      "Photos meant to feel quiet, soft or classical, such as weddings, still lifes or misty landscapes",
+      "Portraits or products that need realistic, exact rendering",
+      "Requests for slick commercial vector, e-commerce style or a frame crammed with decoration"
+    ]
+  },
+  "ja": {
+    "name": "ストリート特色手描き誌",
+    "tagline": "ざらついた手描き線、ぶつかり合う数色の特色、印刷の粒子で、写真をストリート系ジンのポスターにします。",
+    "look": "主役は、直接的で気ままな、少しずれのあるラフな線で描き直し、形はほどよく誇張します。そこに特色の平塗りを入れ、ハッチング、粒子、わずかな版ずれを混ぜて、リソグラフやシルクスクリーンで刷ったように仕上げます。周りにはグリッド、矢印、記号、番号、ステッカー風のラベルを少しだけ置き、スケートマガジンや Y2K のストリートコラージュの雰囲気を出しますが、詰め込みはしません。色は写真から 2〜4 色を取り、冷たい青、青緑、グレー、蛍光の黄緑など、より鮮やかなストリートの配色にします。主役は小さく空きは大きく、タイトルやメモは太さが不揃いで手作り感のある文字です。",
+    "traits": [
+      "ざらついた手描き線",
+      "写真から取った 2〜4 色の特色",
+      "リソとシルクの粒子",
+      "Y2K ストリートコラージュの組版",
+      "小さな主役と大きな空き"
+    ],
+    "good": [
+      "ストリートの空気がある人や物：スケーター、スニーカー、自転車、露店",
+      "少し誇張すると映える動きのある写真：ジャンプ、ダッシュ、振り向き",
+      "バンドのポスター、イベントのフライヤー、ストリートブランドのビジュアル、ジンの表紙にしたい写真"
+    ],
+    "poor": [
+      "静かで柔らかく古典的な雰囲気にしたい写真：ウェディング、静物、霞んだ風景",
+      "写実的で正確な再現が必要な人物写真や商品",
+      "つるっとした商業ベクター、EC 風、装飾で埋め尽くした画面を求める場合"
+    ]
+  },
+  "ko": {
+    "name": "스트리트 별색 손그림",
+    "tagline": "거친 손그림 선, 부딪치는 별색 몇 가지, 인쇄 입자로 사진을 스트리트 진 포스터로 만듭니다.",
+    "look": "주인공을 직설적이고 자유분방하며 조금 어긋난 거친 선으로 다시 그리고, 형태는 적당히 과장합니다. 그 위에 별색 평칠을 넣고 해칭, 입자, 살짝 어긋난 인쇄를 섞어 리소그래프나 실크스크린으로 찍은 듯이 만듭니다. 주변에는 격자, 화살표, 기호, 번호, 스티커 같은 라벨을 조금 두어 스케이트 잡지와 Y2K 스트리트 콜라주 분위기를 내되 쌓아 올리지는 않습니다. 색은 사진에서 2~4가지를 골라 차가운 파랑, 청록, 회색, 형광 연두처럼 더 선명한 스트리트 배색으로 바꿉니다. 주인공은 작고 빈 공간은 넓으며, 제목과 메모는 굵기가 고르지 않은 손맛 나는 글자로 씁니다.",
+    "traits": [
+      "거친 손그림 선",
+      "사진에서 뽑은 별색 2~4개",
+      "리소·실크스크린 입자",
+      "Y2K 스트리트 콜라주 레이아웃",
+      "작은 주인공, 넓은 빈 공간"
+    ],
+    "good": [
+      "거리의 분위기가 있는 사람과 물건: 스케이터, 운동화, 자전거, 길거리 노점",
+      "조금 과장하면 더 살아나는 동작 사진: 점프, 달리기, 휙 돌아보기",
+      "밴드 포스터, 행사 전단, 스트리트 브랜드 비주얼, 진 표지로 쓰고 싶은 사진"
+    ],
+    "poor": [
+      "조용하고 부드럽고 고전적인 느낌이어야 하는 사진: 웨딩, 정물, 안개 낀 풍경",
+      "사실적이고 정확한 재현이 필요한 인물 사진이나 제품",
+      "매끈한 상업 벡터, 쇼핑몰 느낌, 장식으로 꽉 찬 화면을 원하는 경우"
+    ]
+  },
+  "ar": {
+    "name": "مجلة شارع بألوان موضعية",
+    "tagline": "يحوّل صورتك إلى ملصق بروح مجلات الشارع بخطوط يدوية خشنة وبضعة ألوان موضعية متصادمة وحبيبات طباعة.",
+    "look": "يُعاد رسم العنصر بخطوط خشنة مباشرة وعفوية فيها شيء من الخطأ، مع مبالغة خفيفة في الشكل، ثم يُملأ بألوان موضعية مسطّحة تتخللها تظليلات وحبيبات وانزياح طفيف في الطباعة، كأنه خرج من آلة ريسوغراف أو طباعة شاشة حريرية. قد تظهر حوله شبكات وأسهم ورموز وأرقام أو ملصقات صغيرة بروح مجلات التزلج وكولاج الشارع في أسلوب Y2K، من دون تكديس. تُؤخذ من الصورة اثنان إلى أربعة ألوان وتُدفع إلى تصادمات أجرأ بطابع طباعة الشارع، غالباً الأزرق البارد والأخضر المزرق والرمادي والأصفر المخضر الحمضي. العنصر صغير في مساحة فارغة كبيرة، والعناوين والملاحظات بحروف يدوية غير متساوية السماكة.",
+    "traits": [
+      "خط يدوي خشن",
+      "ألوان موضعية من الصورة (2–4)",
+      "حبيبات ريسو وطباعة حريرية",
+      "تنسيق كولاج شارع بأسلوب Y2K",
+      "عنصر صغير وفراغ كبير"
+    ],
+    "good": [
+      "أشخاص وأشياء بروح الشارع: متزلج، حذاء رياضي، دراجة، كشك في الشارع",
+      "صور تتحسن بقليل من المبالغة: قفزة، ركض، التفاتة حادة",
+      "صور لملصق حفلة أو منشور فعالية أو هوية أزياء الشارع أو غلاف كرّاسة"
+    ],
+    "poor": [
+      "صور يُراد لها الهدوء والنعومة أو الطابع الكلاسيكي، كصور الأعراس أو الطبيعة الصامتة أو المناظر الضبابية",
+      "صور شخصية أو منتجات تحتاج إلى تمثيل واقعي دقيق",
+      "طلب رسوم متجهية تجارية لامعة أو طابع المتاجر الإلكترونية أو إطار مكتظ بالزخارف"
+    ]
+  }
+}
