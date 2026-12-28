@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 135｜Street Spot-colour Zine: redraws the key subject of a photo as an experimental street-zine illustration with rough, direct hand-drawn lines, slight exaggeration, flat spot-colour fills, hatching, riso and screen-print grain and small misregistration, plus a few grids, arrows, symbols, numbers or sticker-like labels in a skate-magazine, Y2K collage layout, in 2–4 bold colours from the photo such as cold blue, teal, grey and acid yellow-green, a small subject in large empty space and uneven hand-made lettering. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-135 or asks for zine, skate poster, riso street illustration or Y2K spot-colour graphics from a photo.",
-  "short_description": "街头专色手绘志：用粗粝手绘线、几种撞色专色和 Riso 颗粒，把照片做成街头小志海报",
+  "short_description": "干刷歪斜大字·限定专色·地下演出海报：用粗粝手绘线、几种撞色专色和 Riso 颗粒，把照片做成街头小志海报",
   "zh-CN": {
-    "name": "街头专色手绘志",
+    "name": "干刷歪斜大字·限定专色·地下演出海报",
+    "old_name": "街头专色手绘志",
+    "open": "歪斜的干刷大字压在纸头，底下是粗黑线稿配着几块亮色。边上还散着手写短句和小涂鸦，看着就是一张地下演出的海报。",
+    "points": [
+      {
+        "title": "方向盘后面刷出了车速",
+        "text": "方向盘外圈的酒红色被借了出来，在它后面斜扫出几道干刷，左下还甩了一笔黑折线。方向盘明明停着，凭这几道红刷痕，车子倒像正往前冲。",
+        "sample": "sample-09.png"
+      },
+      {
+        "title": "不透光也像开着灯",
+        "text": "吊灯的透明玻璃换成了粗黑线和橘黄平涂，波浪花边和竖棱都还在。灯罩本身不透光，底边却溅出大片橘黄墨点，就凭这片溢出来的橘黄，米白纸上的吊灯照样像开着。",
+        "sample": "sample-10.png"
+      }
+    ],
+    "trick": "从原图挑两到四种颜色平涂，再叠上粗黑线稿、印刷颗粒和干刷字。这是模仿限定专色，也就是用几支预调油墨单独制版印刷的效果。挪去画电吉他也能用，用黑墨把琴勾出来，背后斜着刷上亮红，就是一张演出招贴。",
+    "trick_prompt": "米白颗粒纸留白，粗黑手绘线稿配两到四种限定专色平涂，带丝网错位与颗粒，加干刷大字和涂鸦。",
+    "when": "轮廓利落、带亮色的照片就能用：一只球鞋、一辆单车、路边的野花，背景乱也不怕。",
     "tagline": "用粗粝的手绘线、几种撞色专色和印刷颗粒，把照片做成一张街头小志海报。",
     "look": "主体被重新画成直接、随性、带点误差的粗粝线稿，造型可以适度夸张变形，再用平涂专色填色，夹着排线、颗粒和轻微套印偏差，像 Riso 或丝网印出来的。周围可以有少量网格、箭头、符号、编号或贴纸式标签，像滑板杂志和 Y2K 街头拼贴，但不堆砌。颜色从照片里取 2–4 种，调成更鲜明的街头撞色，常见冷蓝、青绿、灰和荧光黄绿。主体小，空场大；标题和注记用粗细不均、带手工误差的字。",
     "traits": [
