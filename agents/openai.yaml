@@ -1,4 +1,4 @@
 interface:
   display_name: "XXD Panel 135"
   short_description: "干刷歪斜大字·限定专色·地下演出海报：用粗粝手绘线、几种撞色专色和 Riso 颗粒，把照片做成街头小志海报"
-  default_prompt: "Use $xxd-panel-135 to turn my photo into Street Spot-colour Zine artwork."
+  default_prompt: "Use $xxd-panel-135 to turn my photo into Slanted Dry-Brush Type artwork."

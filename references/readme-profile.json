@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 135｜Street Spot-colour Zine: redraws the key subject of a photo as an experimental street-zine illustration with rough, direct hand-drawn lines, slight exaggeration, flat spot-colour fills, hatching, riso and screen-print grain and small misregistration, plus a few grids, arrows, symbols, numbers or sticker-like labels in a skate-magazine, Y2K collage layout, in 2–4 bold colours from the photo such as cold blue, teal, grey and acid yellow-green, a small subject in large empty space and uneven hand-made lettering. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-135 or asks for zine, skate poster, riso street illustration or Y2K spot-colour graphics from a photo.",
+  "skill_description": "XXD Panel 135｜Slanted Dry-Brush Type · Spot Colours · Underground Gig Poster: redraws the key subject of a photo as an experimental street-zine illustration with rough, direct hand-drawn lines, slight exaggeration, flat spot-colour fills, hatching, riso and screen-print grain and small misregistration, plus a few grids, arrows, symbols, numbers or sticker-like labels in a skate-magazine, Y2K collage layout, in 2–4 bold colours from the photo such as cold blue, teal, grey and acid yellow-green, a small subject in large empty space and uneven hand-made lettering. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-135 or asks for zine, skate poster, riso street illustration or Y2K spot-colour graphics from a photo. Formerly Street Spot-colour Zine.",
   "short_description": "干刷歪斜大字·限定专色·地下演出海报：用粗粝手绘线、几种撞色专色和 Riso 颗粒，把照片做成街头小志海报",
   "zh-CN": {
     "name": "干刷歪斜大字·限定专色·地下演出海报",
@@ -41,7 +41,24 @@
     ]
   },
   "en": {
-    "name": "Street Spot-colour Zine",
+    "name": "Slanted Dry-Brush Type · Spot Colours · Underground Gig Poster",
+    "old_name": "Street Spot-colour Zine",
+    "open": "Slanted dry-brush lettering cuts across the paper, with rough black linework and a few bright flat colours below. Handwritten phrases and little doodles scatter around the edges. It reads like a poster for an underground gig.",
+    "points": [
+      {
+        "title": "Red brushstrokes give the wheel speed",
+        "text": "In the image of the steering wheel, the burgundy from the rim sweeps diagonally behind it in a few dry-brush strokes. A black zigzag flicks out at the lower left. The steering wheel is still, but those red strokes make the car feel as if it is surging forwards.",
+        "sample": "sample-09.png"
+      },
+      {
+        "title": "Opaque, yet still lit",
+        "text": "In the lamp image, the clear glass becomes rough black lines and flat orange-yellow colour, while its scalloped edge and vertical ribs remain. The shade itself lets no light through, but broad orange-yellow ink splashes spill from its bottom edge. That patch of colour makes the lamp on the cream paper look switched on.",
+        "sample": "sample-10.png"
+      }
+    ],
+    "trick": "Choose two to four colours from the original image and lay them in as flat fills, then add rough black linework, print grain and dry-brush lettering. This mimics spot-colour printing, where a few pre-mixed inks are printed from separate plates. Try it on an electric guitar: outline the guitar in black ink, then sweep bright red diagonally behind it for a gig poster.",
+    "trick_prompt": "Cream paper with a grainy texture and open space; rough black hand-drawn linework with two to four flat spot colours, slight screenprint misregistration and grain, plus large dry-brush lettering and doodles.",
+    "when": "Works with photos that have a clear outline and bright colours: a trainer, a bicycle or wildflowers by the roadside. A messy background is fine too.",
     "tagline": "Turns your photo into a street-zine poster with rough hand-drawn lines, a few clashing spot colours and print grain.",
     "look": "The subject is redrawn in direct, loose, slightly imperfect rough lines, with a bit of exaggeration in its shape, then filled with flat spot colours mixed with hatching, grain and small misregistration, as if it came off a riso or screen press. A few grids, arrows, symbols, numbers or sticker-like labels may appear around it, in the spirit of skate magazines and Y2K street collage, without piling up. Two to four colours from the photo are pushed into bolder street-print clashes, often cold blue, teal, grey and acid yellow-green. The subject is small in a big empty field, and titles and notes use uneven, hand-made lettering.",
     "traits": [
@@ -63,15 +80,32 @@
     ]
   },
   "ja": {
-    "name": "ストリート特色手描き誌",
-    "tagline": "ざらついた手描き線、ぶつかり合う数色の特色、印刷の粒子で、写真をストリート系ジンのポスターにします。",
+    "name": "傾いたかすれ文字・色数を絞った特色・地下ライブのポスター",
+    "old_name": "ストリート特色手描き誌",
+    "open": "傾いたドライブラシの大きな文字が紙の上端に入り、その下には太い黒の線画と、ぱっと目を引く色面があります。手書きの短い言葉や小さな落書きが周りに散っていて、ライブハウスのポスターらしい雰囲気です。",
+    "points": [
+      {
+        "title": "ハンドルの後ろに走るワインレッド",
+        "text": "ハンドルの外周にあるワインレッドを拾い、その後ろに斜めのドライブラシを走らせています。左下には黒い折れ線もひと筆。ハンドルは止まっているのに、赤いブラシ跡のおかげで、車が前へ突き進んでいるように見えます。",
+        "sample": "sample-09.png"
+      },
+      {
+        "title": "光って見える吊り下げ灯",
+        "text": "吊り下げ灯は、透明なガラスを太い黒線と橙色の平塗りに置き換えています。波打つ縁取りも縦の筋も残っています。ランプ自体は光を通さない描き方ですが、下端から橙色のインクが大きく飛び散っています。このはみ出した色のおかげで、生成りの紙の上でもランプが点いているように見えます。",
+        "sample": "sample-10.png"
+      }
+    ],
+    "trick": "元の写真から2〜4色を選んで平塗りし、太い黒の線画、印刷の粒子、ドライブラシの文字を重ねます。あらかじめ調合した2〜4色のインクを別々の版で刷る、特色印刷の表現をまねています。エレキギターを描くときにも使えます。黒インクでギターの輪郭を描き、後ろに明るい赤を斜めに刷れば、ライブ告知のポスターになります。",
+    "trick_prompt": "生成りの粒子感のある紙に余白を残す。太い黒の手描き線画に2〜4色の特色を平塗りし、版ズレのベタ塗りと印刷粒子を加える。ドライブラシの大きな文字と落書きを入れる。",
+    "when": "輪郭がはっきりしていて、明るい色のある写真に使えます。スニーカー、自転車、道端の野花など。背景がごちゃついていても大丈夫です。",
+    "tagline": "粗い手描きの線と、ぶつかり合う数色の特色、印刷の粒子感で、写真をストリートジンのポスターに仕上げます。",
     "look": "主役は、直接的で気ままな、少しずれのあるラフな線で描き直し、形はほどよく誇張します。そこに特色の平塗りを入れ、ハッチング、粒子、わずかな版ずれを混ぜて、リソグラフやシルクスクリーンで刷ったように仕上げます。周りにはグリッド、矢印、記号、番号、ステッカー風のラベルを少しだけ置き、スケートマガジンや Y2K のストリートコラージュの雰囲気を出しますが、詰め込みはしません。色は写真から 2〜4 色を取り、冷たい青、青緑、グレー、蛍光の黄緑など、より鮮やかなストリートの配色にします。主役は小さく空きは大きく、タイトルやメモは太さが不揃いで手作り感のある文字です。",
     "traits": [
-      "ざらついた手描き線",
-      "写真から取った 2〜4 色の特色",
-      "リソとシルクの粒子",
-      "Y2K ストリートコラージュの組版",
-      "小さな主役と大きな空き"
+      "粗い手描き線画",
+      "写真から選んだ2〜4色の特色",
+      "リソグラフの印刷粒子",
+      "Y2Kストリートコラージュのレイアウト",
+      "小さなモチーフ、大きな余白"
     ],
     "good": [
       "ストリートの空気がある人や物：スケーター、スニーカー、自転車、露店",
@@ -85,15 +119,32 @@
     ]
   },
   "ko": {
-    "name": "스트리트 별색 손그림",
-    "tagline": "거친 손그림 선, 부딪치는 별색 몇 가지, 인쇄 입자로 사진을 스트리트 진 포스터로 만듭니다.",
+    "name": "기울인 드라이 브러시 글자 · 제한 별색 · 언더 공연 포스터",
+    "old_name": "스트리트 별색 손그림",
+    "open": "비스듬한 드라이 브러시 큰 글자가 종이 위쪽을 눌러요. 아래에는 굵은 검은 선화와 몇 가지 밝은 색의 평면 채색이 깔려 있고, 가장자리에는 손글씨 짧은 문구와 작은 낙서가 흩어져 있어요. 딱 지하 공연 포스터 같은 느낌이에요.",
+    "points": [
+      {
+        "title": "핸들 뒤로 속도감이 번져요",
+        "text": "핸들 바깥 테두리의 와인색을 가져와 뒤쪽으로 비스듬한 드라이 브러시 자국을 몇 줄 쓸어 넣었어요. 왼쪽 아래에는 검은 꺾은 선도 하나 그어져 있어요. 핸들은 분명 멈춰 있는데, 이 붉은 붓 자국 몇 개 덕분에 차가 앞으로 치고 나가는 듯 보여요.",
+        "sample": "sample-09.png"
+      },
+      {
+        "title": "불투명한 등갓도 켜진 듯",
+        "text": "투명한 등갓을 굵은 검은 선과 주황색 평면 채색으로 다시 그렸어요. 물결 모양 장식과 세로 홈은 그대로 남겼죠. 등갓은 빛이 통하지 않는데도 밑부분에는 주황색 잉크 점을 넓게 흩뿌렸어요. 밑으로 번진 이 주황색 덕분에 미색 종이 위의 등도 여전히 켜진 것처럼 보여요.",
+        "sample": "sample-10.png"
+      }
+    ],
+    "trick": "원본에서 2~4가지 색을 골라 평면 채색하고, 굵은 검은 선화와 인쇄 입자감, 드라이 브러시 글자를 겹쳐요. 별색 인쇄, 즉 미리 조색한 잉크 몇 종류를 각각 별도 판으로 찍는 효과를 흉내 내는 거예요. 전기 기타를 그릴 때도 응용할 수 있어요. 검은 잉크로 기타 윤곽을 잡고 뒤에 밝은 빨강을 비스듬히 붓으로 쓸어주면 공연 포스터가 돼요.",
+    "trick_prompt": "미색 종이 결이 보이는 여백, 굵은 검은 손그림 선화, 2~4가지 별색으로 평면 채색, 실크스크린 인쇄의 어긋남과 인쇄 입자감, 드라이 브러시 큰 글자와 낙서.",
+    "when": "윤곽이 또렷하고 밝은 색이 들어간 사진이면 잘 맞아요. 운동화 한 짝, 자전거 한 대, 길가의 들꽃처럼요. 배경이 복잡해도 괜찮아요.",
+    "tagline": "거친 손그림 선화와 사진에서 고른 몇 가지 대비되는 별색, 인쇄 입자감으로 사진을 스트리트 진 포스터로 바꿉니다.",
     "look": "주인공을 직설적이고 자유분방하며 조금 어긋난 거친 선으로 다시 그리고, 형태는 적당히 과장합니다. 그 위에 별색 평칠을 넣고 해칭, 입자, 살짝 어긋난 인쇄를 섞어 리소그래프나 실크스크린으로 찍은 듯이 만듭니다. 주변에는 격자, 화살표, 기호, 번호, 스티커 같은 라벨을 조금 두어 스케이트 잡지와 Y2K 스트리트 콜라주 분위기를 내되 쌓아 올리지는 않습니다. 색은 사진에서 2~4가지를 골라 차가운 파랑, 청록, 회색, 형광 연두처럼 더 선명한 스트리트 배색으로 바꿉니다. 주인공은 작고 빈 공간은 넓으며, 제목과 메모는 굵기가 고르지 않은 손맛 나는 글자로 씁니다.",
     "traits": [
-      "거친 손그림 선",
-      "사진에서 뽑은 별색 2~4개",
-      "리소·실크스크린 입자",
+      "거친 손그림 선화",
+      "사진에서 고른 별색 2~4가지",
+      "리소그래프 인쇄 입자감",
       "Y2K 스트리트 콜라주 레이아웃",
-      "작은 주인공, 넓은 빈 공간"
+      "작은 주체와 넓은 빈 공간"
     ],
     "good": [
       "거리의 분위기가 있는 사람과 물건: 스케이터, 운동화, 자전거, 길거리 노점",
@@ -107,15 +158,32 @@
     ]
   },
   "ar": {
-    "name": "مجلة شارع بألوان موضعية",
-    "tagline": "يحوّل صورتك إلى ملصق بروح مجلات الشارع بخطوط يدوية خشنة وبضعة ألوان موضعية متصادمة وحبيبات طباعة.",
+    "name": "حروف مائلة بفرشاة شبه جافة · ألوان خاصة محدودة · ملصق حفل موسيقي",
+    "old_name": "مجلة شارع بألوان موضعية",
+    "open": "تتصدر الحروف الكبيرة المائلة، المرسومة بفرشاة شبه جافة، أعلى الورقة. وتحتها خطوط سوداء خشنة مع مساحات قليلة من الألوان الزاهية. وعلى الحواف عبارات قصيرة مكتوبة بخط اليد ورسوم صغيرة؛ فتبدو الصورة كملصق لحفل موسيقي بديل.",
+    "points": [
+      {
+        "title": "ضربات جافة مائلة توحي بسرعة السيارة",
+        "text": "في صورة عجلة القيادة، استُعير اللون الخمري من طوقها، ومُرّرت خلفها بضع ضربات مائلة بفرشاة شبه جافة، وفي أسفل اليسار خط أسود متعرج بضربة واحدة. العجلة ثابتة، لكن آثار الفرشاة الحمراء تجعل السيارة تبدو كأنها تندفع إلى الأمام.",
+        "sample": "sample-09.png"
+      },
+      {
+        "title": "مصباح يبدو مضيئاً رغم عتامة زجاجه",
+        "text": "في صورة المصباح المعلّق، حلّت خطوط سوداء خشنة ومساحات برتقالية مصفرة محل الزجاج الشفاف، مع الإبقاء على الحافة المتموجة والأضلاع الرأسية. غطاء المصباح معتم، لكن بقع الحبر البرتقالية المتناثرة من حافته السفلية تجعله يبدو مضيئاً فوق الورق العاجي.",
+        "sample": "sample-10.png"
+      }
+    ],
+    "trick": "اختر من الصورة الأصلية لونين إلى أربعة ألوان، واملأ بها المساحات المسطحة. ثم أضف خطوطاً سوداء سميكة، وحبيبات الطباعة، وحروفاً مرسومة بفرشاة شبه جافة. هكذا تحاكي الطباعة بألوان خاصة، أي مزج بضعة أنواع من الحبر مسبقاً وطباعة كل لون بلوح مستقل. ويمكن تطبيق الفكرة عند رسم غيتار كهربائي: ارسم حدوده بالحبر الأسود، وامسح خلفه بالأحمر الزاهي بزاوية، فتكون النتيجة ملصقاً لحفل موسيقي.",
+    "trick_prompt": "ورق عاجي محبب مع مساحات بيضاء، وخطوط سوداء خشنة مرسومة باليد مع تلوين مسطح بلونين إلى أربعة من ألوان الطباعة الخاصة، وآثار انزياح في الطباعة بالشاشة الحريرية وحبيبات طباعة، وحروف كبيرة مرسومة بفرشاة شبه جافة ورسوم صغيرة.",
+    "when": "تناسب الصور ذات الحدود الواضحة والألوان الزاهية: حذاء رياضي، دراجة، أو أزهار برية على جانب الطريق. ولا بأس إن كانت الخلفية مزدحمة.",
+    "tagline": "تحوّل صورتك إلى ملصق بأسلوب مجلة مستقلة صغيرة، بخطوط يدوية خشنة، وألوان طباعة خاصة متباينة، وحبيبات الطباعة.",
     "look": "يُعاد رسم العنصر بخطوط خشنة مباشرة وعفوية فيها شيء من الخطأ، مع مبالغة خفيفة في الشكل، ثم يُملأ بألوان موضعية مسطّحة تتخللها تظليلات وحبيبات وانزياح طفيف في الطباعة، كأنه خرج من آلة ريسوغراف أو طباعة شاشة حريرية. قد تظهر حوله شبكات وأسهم ورموز وأرقام أو ملصقات صغيرة بروح مجلات التزلج وكولاج الشارع في أسلوب Y2K، من دون تكديس. تُؤخذ من الصورة اثنان إلى أربعة ألوان وتُدفع إلى تصادمات أجرأ بطابع طباعة الشارع، غالباً الأزرق البارد والأخضر المزرق والرمادي والأصفر المخضر الحمضي. العنصر صغير في مساحة فارغة كبيرة، والعناوين والملاحظات بحروف يدوية غير متساوية السماكة.",
     "traits": [
-      "خط يدوي خشن",
-      "ألوان موضعية من الصورة (2–4)",
-      "حبيبات ريسو وطباعة حريرية",
-      "تنسيق كولاج شارع بأسلوب Y2K",
-      "عنصر صغير وفراغ كبير"
+      "خطوط يدوية خشنة",
+      "من لونين إلى أربعة ألوان طباعة خاصة مأخوذة من الصورة",
+      "حبيبات طباعة الريزوغراف",
+      "تنسيق كولاج بطابع الشارع وY2K",
+      "عنصر صغير ومساحة فارغة واسعة"
     ],
     "good": [
       "أشخاص وأشياء بروح الشارع: متزلج، حذاء رياضي، دراجة، كشك في الشارع",

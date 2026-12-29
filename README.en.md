@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 135｜Street Spot-colour Zine
+# XXD Panel 135｜Slanted Dry-Brush Type · Spot Colours · Underground Gig Poster
 
 **Turns your photo into a street-zine poster with rough hand-drawn lines, a few clashing spot colours and print grain.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+Slanted dry-brush lettering cuts across the paper, with rough black linework and a few bright flat colours below. Handwritten phrases and little doodles scatter around the edges. It reads like a poster for an underground gig.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-09.png" alt="Red brushstrokes give the wheel speed"><br><strong>Red brushstrokes give the wheel speed</strong><br>In the image of the steering wheel, the burgundy from the rim sweeps diagonally behind it in a few dry-brush strokes. A black zigzag flicks out at the lower left. The steering wheel is still, but those red strokes make the car feel as if it is surging forwards.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-10.png" alt="Opaque, yet still lit"><br><strong>Opaque, yet still lit</strong><br>In the lamp image, the clear glass becomes rough black lines and flat orange-yellow colour, while its scalloped edge and vertical ribs remain. The shade itself lets no light through, but broad orange-yellow ink splashes spill from its bottom edge. That patch of colour makes the lamp on the cream paper look switched on.</td>
+  </tr>
+</table>
+
+**Steal this trick:** Choose two to four colours from the original image and lay them in as flat fills, then add rough black linework, print grain and dry-brush lettering. This mimics spot-colour printing, where a few pre-mixed inks are printed from separate plates. Try it on an electric guitar: outline the guitar in black ink, then sweep bright red diagonally behind it for a gig poster.
+
+Copy this line:
+
+> Cream paper with a grainy texture and open space; rough black hand-drawn linework with two to four flat spot colours, slight screenprint misregistration and grain, plus large dry-brush lettering and doodles.
+
+**When to use it:** Works with photos that have a clear outline and bright colours: a trainer, a bicycle or wildflowers by the roadside. A messy background is fine too.
+
+**Formerly:** Street Spot-colour Zine<br>**Keywords:** Rough hand-drawn line · 2–4 spot colours from the photo · Riso and screen-print grain · Y2K street collage layout · Small subject, big empty field
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 135 prompt.
 
-- **What it looks like:** The subject is redrawn in direct, loose, slightly imperfect rough lines, with a bit of exaggeration in its shape, then filled with flat spot colours mixed with hatching, grain and small misregistration, as if it came off a riso or screen press. A few grids, arrows, symbols, numbers or sticker-like labels may appear around it, in the spirit of skate magazines and Y2K street collage, without piling up. Two to four colours from the photo are pushed into bolder street-print clashes, often cold blue, teal, grey and acid yellow-green. The subject is small in a big empty field, and titles and notes use uneven, hand-made lettering.
-- **Keywords:** Rough hand-drawn line · 2–4 spot colours from the photo · Riso and screen-print grain · Y2K street collage layout · Small subject, big empty field
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 
